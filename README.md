@@ -5,7 +5,7 @@ Org-wide GitHub defaults for [Pantessa](https://www.pantessa.com).
 | Path | What it does |
 | :-- | :-- |
 | `profile/README.md` | The organization landing page — what visitors see at [github.com/Pantessa](https://github.com/Pantessa). |
-| `profile/assets/` | Images the landing page references. Sourced from the Emerald Cut brand kit (`website/public/brand/emerald/`); regenerate there, then copy here. |
+| `profile/assets/` | Images the landing page references. The Cut P lockups from the brand kit (`website/public/brand/cut-p/`); regenerate there, then copy here. |
 
 ## Editing the landing page
 
@@ -23,4 +23,4 @@ Two things to know:
   you swap the artwork.
 
 Brand rules — the weight ladder, the palette, what the mark may never do — live in
-[`website/public/brand/emerald/README.md`](https://github.com/Pantessa/website/blob/main/public/brand/emerald/README.md).
+[`website/public/brand/cut-p/`](https://github.com/Pantessa/website/tree/main/public/brand/cut-p).

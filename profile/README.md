@@ -28,11 +28,12 @@ Pick the door that matches what you're doing. Each one is a few minutes, not an 
 
 |  | You want to… | Go |
 | :-- | :-- | :-- |
+| 💳 | **Take a payment.** Your customer pays in USDC, or from the crypto and stocks they already hold. The money goes straight to your wallet. | [Pantessa Checkout](https://www.pantessa.com/checkout) · [docs](https://www.pantessa.com/docs/checkout) |
 | 🪄 | **Just use it.** Connect a wallet, type an ask, sign a real transaction. | [Your first five minutes](https://www.pantessa.com/docs/first-five-minutes) → [try it](https://www.pantessa.com/chat) |
 | 🔗 | **Mint an intent link.** Turn one sentence into a link anyone can open and execute against *their* wallet — and earn half the fees it produces. | [Intent links](https://www.pantessa.com/docs/links) → [mint one](https://www.pantessa.com/links) |
 | 🧩 | **Embed the chat on your site.** Five lines. Signs with the host page's wallet. | [Embed docs](https://www.pantessa.com/docs/embed) · [`pantessa`](https://www.npmjs.com/package/pantessa) · [live example ↗](https://robinhood.pantessa.com) |
 | 🤖 | **Give your agent hands.** Open an intent, hand it to your human to sign, hear back on a signed webhook. | [The agent desk](https://www.pantessa.com/docs/desk) |
-| 🛡️ | **Check our work.** How guards, spend policy, and the kill switch actually fail closed. | [Trust & safety](https://www.pantessa.com/docs/trust) · [GUARDRAILS.md](https://github.com/Pantessa/website/blob/main/GUARDRAILS.md) |
+| 🛡️ | **Check our work.** How the guards and the kill switch actually fail closed. | [Trust & safety](https://www.pantessa.com/docs/trust) · [GUARDRAILS.md](https://github.com/Pantessa/website/blob/main/GUARDRAILS.md) |
 
 ## Repositories
 
@@ -72,7 +73,7 @@ gate, so a compound ask can never have half of it silently dropped.
 **Formerly Yeetful.** Same company, same team, new name — the public record is at
 [pantessa.com/rebrand](https://www.pantessa.com/rebrand).
 
-Found a security issue? Please report it privately to **hello@yeetful.com** rather than opening an issue —
+Found a security issue? Please report it privately to **hello@pantessa.com** rather than opening an issue —
 our [threat model](https://github.com/Pantessa/website/blob/main/THREAT-MODEL.md) is the place to start.
 
 </div>
